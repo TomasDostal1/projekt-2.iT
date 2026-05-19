@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Mini Twitter</title>
+    <link
+      rel="stylesheet"
+      href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="page-header">
+        <div class="header-text">
+          <h1>Mini Twitter</h1>
+          <p>Simple page connected to two database tables</p>
+        </div>
+
+        <a
+          href="login.html"
+          id="userButton"
+          class="user-button">
+          <img
+            src="profile-picture.png"
+            id="headerAvatar"
+            class="header-avatar"
+            alt="Profile picture" />
+          <span id="headerUsername">User</span>
+        </a>
+      </header>
+
+      <main>
+        <article class="feed">
+          <h2>Feed</h2>
+          <div id="postsList"></div>
+        </article>
+      </main>
+
+      <footer class="page-footer">
+        <nav
+          class="footer-nav"
+          aria-label="Bottom menu">
+          <a
+            href="post.html"
+            class="footer-link"
+            >+</a
+          >
+          <a
+            href="index.html"
+            class="footer-link"
+            >Home</a
+          >
+          <button type="button">#</button>
+        </nav>
+      </footer>
+    </div>
+
+    <script src="server.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

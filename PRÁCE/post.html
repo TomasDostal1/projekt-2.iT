@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New post</title>
+    <link rel="stylesheet" href="post.css" />
+  </head>
+  <body>
+    <div class="post-app">
+      <header class="post-header">
+        <h1>New post</h1>
+        <a href="index.html">Back to feed</a>
+      </header>
+
+      <main>
+        <section class="post-box">
+          <h2 id="pageTitle">Create post</h2>
+          <p id="currentUserText">No user is logged in.</p>
+
+          <form id="postForm">
+            <input type="hidden" id="postId" />
+
+            <label for="postText">Post text</label>
+            <textarea id="postText" maxlength="500" required></textarea>
+
+            <button type="submit" id="postSubmit">Add post</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="server.js"></script>
+    <script src="post.js"></script>
+  </body>
+</html>

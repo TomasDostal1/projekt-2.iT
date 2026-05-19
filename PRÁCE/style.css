@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  color: #111;
+}
+
+.app {
+  width: 95%;
+  max-width: 950px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header,
+.feed,
+.page-footer {
+  background: white;
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  margin: 10px 0;
+  padding: 15px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-icon {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.user-button {
+  color: black;
+  text-decoration: none;
+  border: 1px solid #aaaaaa;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #eeeeee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 80px;
+}
+
+.header-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #dddddd;
+}
+
+.footer-link {
+  color: black;
+  text-decoration: none;
+  border: 1px solid #aaaaaa;
+  border-radius: 8px;
+  padding: 9px 15px;
+  background: #eeeeee;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+main {
+  flex: 1;
+}
+
+.post {
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 12px;
+  padding-right: 155px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.user-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-row p {
+  margin: 4px 0 0;
+  word-break: break-all;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #dddddd;
+}
+
+.post-text {
+  white-space: pre-wrap;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+button {
+  font-size: 15px;
+  padding: 9px;
+  cursor: pointer;
+}
+
+.danger {
+  color: red;
+}
+
+.empty {
+  font-style: italic;
+}
+
+.page-footer {
+  position: sticky;
+  bottom: 0;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.footer-nav button,
+.footer-link {
+  min-width: 80px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .page-header {
+    flex-wrap: wrap;
+  }
+
+  .user-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mini Twitter</title>
+    <link
+      rel="stylesheet"
+      href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Mini Twitter</h1>
+        <p>CRUD aplikace propojená s MySQL tabulkami</p>
+      </header>
+      <main>
+        <section class="card">
+          <h2>Uživatelé</h2>
+          <form id="userForm">
+            <input
+              type="hidden"
+              id="oldUsername" />
+            <label>Username</label>
+            <input
+              type="text"
+              id="username"
+              maxlength="50"
+              required />
+            <label>Avatar URL</label>
+            <input
+              type="text"
+              id="avatar"
+              maxlength="1000"
+              placeholder="https://..." />
+            <button
+              type="submit"
+              id="userSubmit">
+              Přidat uživatele
+            </button>
+          </form>
+          <div id="usersList"></div>
+        </section>
+        <section class="card">
+          <h2>Příspěvky</h2>
+          <form id="postForm">
+            <input
+              type="hidden"
+              id="postId" />
+            <label>Autor</label>
+            <select
+              id="postUsername"
+              required>
+              <option value="">Vyber autora</option>
+            </select>
+            <label>Text příspěvku</label>
+            <textarea
+              id="postText"
+              maxlength="500"
+              required></textarea>
+            <button
+              type="submit"
+              id="postSubmit">
+              Přidat příspěvek
+            </button>
+          </form>
+          <div id="postsList"></div>
+        </section>
+      </main>
+    </div>
+    <script src="server.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
